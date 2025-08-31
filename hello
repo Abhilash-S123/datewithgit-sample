@@ -1,3 +1,9 @@
 hello , this is my first git commit or version create
+<<<<<<< HEAD
 recursive merging
 conflict creation 2
+=======
+recursive merging  
+creating conflict
+
+>>>>>>> feature
